@@ -81,6 +81,11 @@
             <entry>dev.igawa6.edenduo/org.yuzu.yuzu_emu.activities.EmulationActivity</entry>
         </rule>
     </emulator>
+	<emulator name="GBA-DS">
+    <rule type="androidpackage">
+        <entry>io.github.kyannon.gbads/.LauncherActivity</entry>
+    </rule>
+    </emulator>
 	<emulator name="GOPHER64">
         <!-- Nintendo 64 emulator Gopher64 -->
         <rule type="androidpackage">
