@@ -8,6 +8,12 @@
 			<entry>com.armsx3.play/com.armsx2.Main</entry>
         </rule>
     </emulator>
+    <emulator name="AZAHAR-RF">
+    <!-- Nintendo 3DS emulator Azahar RF-->
+    <rule type="androidpackage">
+        <entry>io.github.rfandango.azahar/org.citra.citra_emu.activities.EmulationActivity</entry>
+    </rule>
+    </emulator>
 	<emulator name="BENJI-SC">
         <!-- Nintendo Switch emulator Benji-SC -->
         <rule type="androidpackage">
@@ -80,6 +86,11 @@
         <rule type="androidpackage">
             <entry>dev.igawa6.edenduo/org.yuzu.yuzu_emu.activities.EmulationActivity</entry>
         </rule>
+    </emulator>
+	<emulator name="GBA-DS">
+    <rule type="androidpackage">
+        <entry>io.github.kyannon.gbads/.LauncherActivity</entry>
+    </rule>
     </emulator>
 	<emulator name="GOPHER64">
         <!-- Nintendo 64 emulator Gopher64 -->
